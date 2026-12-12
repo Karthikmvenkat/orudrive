@@ -105,7 +105,7 @@ export default async function PartnerActiveRentalsPage({
 
       <AdminPanel
         title="On the road and booked ahead"
-        description="Rental length is fixed by the booking the rider reserved; SavariGo does not store a separate extension request, so agree any change with the rider through Support."
+        description="Rental length is fixed by the booking the rider reserved; OruDrive does not store a separate extension request, so agree any change with the rider through Support."
       >
         <AdminTable
           minWidth={1180}

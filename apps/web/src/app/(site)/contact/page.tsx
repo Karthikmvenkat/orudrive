@@ -14,7 +14,7 @@ import { ContactForm } from "@/components/shared/contact-form";
 export const metadata: Metadata = {
   title: "Contact Us",
   description:
-    "Call, WhatsApp or email SavariGo — 24/7 support for bookings, payments, vehicle issues and partnerships in Puducherry.",
+    "Call, WhatsApp or email OruDrive — 24/7 support for bookings, payments, vehicle issues and partnerships in Puducherry.",
 };
 
 const channels = [

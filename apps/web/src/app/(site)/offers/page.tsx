@@ -7,7 +7,7 @@ import { CouponsGrid } from "@/components/offers/coupons-grid";
 export const metadata: Metadata = {
   title: "Offers & Coupons",
   description:
-    "Save on your next ride with live SavariGo coupons for bike, scooter and car rentals in Puducherry. Copy a code and use it at checkout.",
+    "Save on your next ride with live OruDrive coupons for bike, scooter and car rentals in Puducherry. Copy a code and use it at checkout.",
 };
 
 const steps = [
@@ -81,7 +81,7 @@ export default function OffersPage() {
               <li>Discounts apply to the rental amount, not the refundable security deposit.</li>
               <li>Minimum order values are calculated before taxes and fees.</li>
               <li>Cancelled bookings release the coupon back to your account.</li>
-              <li>SavariGo may withdraw or change an offer at any time without notice.</li>
+              <li>OruDrive may withdraw or change an offer at any time without notice.</li>
             </ul>
           </div>
           <div className="relative overflow-hidden rounded-panel bg-forest p-6 text-white">
@@ -91,7 +91,7 @@ export default function OffersPage() {
               Refer a friend, both ride free
             </h2>
             <p className="mt-2 text-[12.5px] leading-relaxed text-white/70">
-              Invite a friend to SavariGo and you&apos;ll both get ₹200 in ride credit after
+              Invite a friend to OruDrive and you&apos;ll both get ₹200 in ride credit after
               their first completed booking. Rolling out to all accounts this quarter.
             </p>
             <Link

@@ -55,7 +55,7 @@ export default async function PartnerPortalLayout({
       user={user}
       nav={PARTNER_NAV}
       titles={PARTNER_TITLES}
-      brandLabel="SavariGo Partners"
+      brandLabel="OruDrive Partners"
       roleLabel="Rental Partner"
       homeHref="/partner"
       notificationsHref="/partner/notifications"

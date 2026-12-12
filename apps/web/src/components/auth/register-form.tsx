@@ -131,7 +131,7 @@ export function RegisterForm() {
         return;
       }
       await refresh();
-      toast.success("Welcome to SavariGo");
+      toast.success("Welcome to OruDrive");
       router.push("/dashboard");
       router.refresh();
     } catch (error) {

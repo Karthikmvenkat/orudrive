@@ -75,7 +75,7 @@ export function AppDownloadSection() {
           <div className="py-2 text-center lg:py-10 lg:text-left">
             <p className="label-overline mb-2">Ride smarter</p>
             <h2 className="text-[28px] font-extrabold leading-[1.1] tracking-[-0.03em] text-ink sm:text-[34px]">
-              Get the <span className="text-brand-600">SavariGo</span> App
+              Get the <span className="text-brand-600">OruDrive</span> App
             </h2>
             <p className="mx-auto mt-2 max-w-sm text-[13.5px] leading-relaxed text-muted lg:mx-0">
               Book rides, manage bookings, get exclusive offers and more — all in
@@ -106,7 +106,7 @@ export function AppDownloadSection() {
             <div className="rounded-2xl border border-line bg-white p-3 shadow-soft">
               <div
                 className="grid size-[126px] grid-cols-[repeat(21,1fr)] gap-[1px]"
-                aria-label="QR code to download the SavariGo app"
+                aria-label="QR code to download the OruDrive app"
                 role="img"
               >
                 {qrCells.map((on, i) => (

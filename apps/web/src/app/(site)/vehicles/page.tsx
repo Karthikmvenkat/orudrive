@@ -8,7 +8,7 @@ import { vehicles as fixtures } from "@/lib/data/vehicles";
 export const metadata: Metadata = {
   title: "All Vehicles for Rent in Puducherry",
   description:
-    "Browse every scooter, motorcycle and car available on SavariGo in Puducherry. Transparent daily pricing, verified vendors and free cancellation up to 24 hours.",
+    "Browse every scooter, motorcycle and car available on OruDrive in Puducherry. Transparent daily pricing, verified vendors and free cancellation up to 24 hours.",
 };
 
 const typeOptions = [
@@ -37,7 +37,7 @@ export default async function AllVehiclesPage({
     <>
       <BrowseHeader
         title="All Vehicles"
-        description="Every scooter, motorcycle and self-drive car available on SavariGo — filter by type, fuel, seats and budget."
+        description="Every scooter, motorcycle and self-drive car available on OruDrive — filter by type, fuel, seats and budget."
         count={allVehicles.filter((vehicle) => vehicle.available).length}
       >
         <Breadcrumbs

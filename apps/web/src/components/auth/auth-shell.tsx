@@ -40,7 +40,7 @@ export function AuthShell({ children }: { children: React.ReactNode }) {
             <Link href="/privacy" className="hover:text-white">
               Privacy
             </Link>
-            <span>© 2026 SavariGo</span>
+            <span>© 2026 OruDrive</span>
           </div>
         </div>
       </div>

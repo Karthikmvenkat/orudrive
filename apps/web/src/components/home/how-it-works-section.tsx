@@ -11,7 +11,7 @@ const icons = {
 
 export function HowItWorksSection({
   eyebrow = "Simple by design",
-  title = "How SavariGo Works",
+  title = "How OruDrive Works",
   description = "Book your ride in just 4 simple steps. No queues, no calls, no paperwork at the counter.",
 }: {
   eyebrow?: string;

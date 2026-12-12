@@ -154,7 +154,7 @@ export default async function BookingDetailPage({
                 <div className="min-w-0 flex-1">
                   <h3 className="text-[15px] font-bold text-ink">{booking.vehicleName}</h3>
                   <p className="mt-0.5 text-[12px] text-muted">
-                    {vehicle ? `${vehicle.year} · ${vehicle.brand}` : "SavariGo fleet"}
+                    {vehicle ? `${vehicle.year} · ${vehicle.brand}` : "OruDrive fleet"}
                   </p>
                   <div className="mt-3 flex flex-wrap gap-2">
                     {vehicle && (

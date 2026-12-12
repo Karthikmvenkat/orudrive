@@ -139,7 +139,7 @@ export default function DriverOnDemandPage() {
               A driver who knows the coast
             </h2>
             <p className="mt-2.5 text-[14px] leading-relaxed text-muted">
-              Every SavariGo driver has at least three years of experience on Pondicherry roads.
+              Every OruDrive driver has at least three years of experience on Pondicherry roads.
               They know which beach is quietest at sunset and where the parking actually is.
             </p>
             <ul className="mt-6 grid gap-2.5 sm:grid-cols-2">
@@ -159,7 +159,7 @@ export default function DriverOnDemandPage() {
             <div className="relative aspect-[4/3] overflow-hidden rounded-panel">
               <Image
                 src="/images/services/driver-service.jpg"
-                alt="Professional SavariGo driver with a car in Puducherry"
+                alt="Professional OruDrive driver with a car in Puducherry"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
                 className="object-cover"

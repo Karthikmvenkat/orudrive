@@ -281,8 +281,8 @@ export function VehicleWizard({
       {step === 2 && (
         <section className="grid gap-3 rounded-panel border border-line bg-surface p-5">
           <p className="text-[12.5px] leading-relaxed text-muted">
-            SavariGo stores listing photos as links. Use the URL of an image you have already
-            uploaded to your own host or to the SavariGo media folder — the first one becomes the
+            OruDrive stores listing photos as links. Use the URL of an image you have already
+            uploaded to your own host or to the OruDrive media folder — the first one becomes the
             gallery hero on the customer site.
           </p>
           {[
@@ -342,7 +342,7 @@ export function VehicleWizard({
             </p>
             <p className="mt-1.5 text-[11.5px] leading-relaxed text-muted">
               Hourly tariffs and doorstep-delivery charges have no columns in the booking engine,
-              so SavariGo prices by day plus the extra-km rate, the deposit and the weekly or
+              so OruDrive prices by day plus the extra-km rate, the deposit and the weekly or
               monthly discount. Put any delivery fee you charge into the description instead.
             </p>
           </div>
@@ -381,7 +381,7 @@ export function VehicleWizard({
               This listing is submitted as Pending approval
             </p>
             <p className="mt-1.5 text-[11.5px] leading-relaxed text-amber-900/80">
-              Partners cannot approve their own vehicles, so SavariGo always files a new listing
+              Partners cannot approve their own vehicles, so OruDrive always files a new listing
               with status DRAFT. Master Admin reviews the RC, insurance and photos, then sets the
               vehicle to Available — only then does it appear on the customer website and app.
             </p>

@@ -75,7 +75,7 @@ export function LoginForm() {
         Welcome back!
       </h1>
       <p className="mt-1.5 text-[13px] text-muted">
-        Login to your SavariGo account to manage rides and offers.
+        Login to your OruDrive account to manage rides and offers.
       </p>
 
       <form onSubmit={handleSubmit(onSubmit)} className="mt-6 space-y-4">
@@ -166,7 +166,7 @@ export function LoginForm() {
       </div>
 
       <p className="mt-6 text-center text-[12.5px] text-muted">
-        New to SavariGo?{" "}
+        New to OruDrive?{" "}
         <Link href="/register" className="font-semibold text-brand-700 hover:underline">
           Create an account
         </Link>

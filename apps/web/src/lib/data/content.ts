@@ -30,7 +30,7 @@ export const coupons: Coupon[] = [
   {
     code: "WELCOME100",
     title: "₹100 off your first booking",
-    description: "New to SavariGo? Take ₹100 off any vehicle, any duration.",
+    description: "New to OruDrive? Take ₹100 off any vehicle, any duration.",
     type: "flat",
     value: 100,
     minOrder: 399,

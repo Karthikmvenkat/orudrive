@@ -10,7 +10,7 @@ export default async function AdminLayout({ children }: { children: React.ReactN
       user={user}
       nav={ADMIN_NAV}
       titles={ADMIN_TITLES}
-      brandLabel="SavariGo Admin"
+      brandLabel="OruDrive Admin"
       roleLabel="Master Admin"
       homeHref="/admin"
       notificationsHref="/admin/notifications"

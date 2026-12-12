@@ -8,21 +8,21 @@ const services = [
     subtitle: "Ride the city",
     href: "/bikes-scooters",
     image: "/images/services/rental-bikes.png",
-    alt: "Green scooter available for rent on SavariGo",
+    alt: "Green scooter available for rent on OruDrive",
   },
   {
     title: "Rental Cars",
     subtitle: "Drive your way",
     href: "/cars",
     image: "/images/services/rental-cars.png",
-    alt: "White sedan available for self-drive rent on SavariGo",
+    alt: "White sedan available for self-drive rent on OruDrive",
   },
   {
     title: "Rental Vans",
     subtitle: "Crew & cargo moves",
     href: "/vans",
     image: "/images/services/rental-vans.png",
-    alt: "White passenger van available for rent on SavariGo",
+    alt: "White passenger van available for rent on OruDrive",
   },
   {
     title: "Tow Vehicle",
@@ -36,7 +36,7 @@ const services = [
     subtitle: "Professional support",
     href: "/driver-on-demand",
     image: "/images/services/acting-driver.png",
-    alt: "SavariGo professional driver in a green uniform",
+    alt: "OruDrive professional driver in a green uniform",
   },
   {
     title: "Mobile Puncher",

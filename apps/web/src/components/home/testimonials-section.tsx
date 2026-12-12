@@ -9,7 +9,7 @@ export function TestimonialsSection() {
       <SectionHeading
         eyebrow="Rider stories"
         title="10,000+ rides. 4.8 average rating."
-        description="Real reviews from riders who booked scooters, cars and drivers with SavariGo."
+        description="Real reviews from riders who booked scooters, cars and drivers with OruDrive."
         action={{ label: "Read all reviews", href: "/about#reviews" }}
       />
 

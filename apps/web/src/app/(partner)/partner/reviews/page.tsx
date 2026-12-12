@@ -29,7 +29,7 @@ export default async function PartnerReviewsPage({
   return (
     <AdminPage
       title="Reviews & Ratings"
-      description="Only published rider reviews on your own vehicles. SavariGo moderates submissions, so this list matches what customers see on the listing page."
+      description="Only published rider reviews on your own vehicles. OruDrive moderates submissions, so this list matches what customers see on the listing page."
       notice={firstParam(params.notice)}
       error={firstParam(params.error)}
       action={

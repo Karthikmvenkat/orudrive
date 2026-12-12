@@ -72,7 +72,7 @@ const faqItems = [
   {
     question: "Is a helmet provided for the passenger?",
     answer:
-      "Yes. Every SavariGo captain carries a certified pillion helmet. If a helmet is missing or damaged, refuse the ride and report it in-app — you won't be charged.",
+      "Yes. Every OruDrive captain carries a certified pillion helmet. If a helmet is missing or damaged, refuse the ride and report it in-app — you won't be charged.",
   },
   {
     question: "How is the fare calculated?",
@@ -169,7 +169,7 @@ export default function BikeTaxiPage() {
             <div className="relative aspect-[4/3] overflow-hidden rounded-panel">
               <Image
                 src="/images/services/bike-taxi.jpg"
-                alt="SavariGo bike taxi captain in Puducherry"
+                alt="OruDrive bike taxi captain in Puducherry"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
                 className="object-cover"

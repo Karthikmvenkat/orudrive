@@ -4,7 +4,7 @@ import { ForgotPasswordForm } from "@/components/auth/forgot-form";
 
 export const metadata: Metadata = {
   title: "Reset password",
-  description: "Reset the password for your SavariGo account.",
+  description: "Reset the password for your OruDrive account.",
 };
 
 export default function ForgotPasswordPage() {

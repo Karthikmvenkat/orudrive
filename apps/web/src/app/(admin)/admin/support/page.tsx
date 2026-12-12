@@ -188,7 +188,7 @@ export default async function AdminSupportPage({
                             {message.body}
                           </p>
                           <p className="mt-1 text-[10.5px] text-muted">
-                            {message.isFromStaff ? "SavariGo staff" : (message.authorEmail ?? "Rider")}
+                            {message.isFromStaff ? "OruDrive staff" : (message.authorEmail ?? "Rider")}
                             {" · "}
                             {whenTime(message.createdAt)}
                           </p>

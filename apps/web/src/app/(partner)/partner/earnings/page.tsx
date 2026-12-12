@@ -187,7 +187,7 @@ export default async function PartnerEarningsPage({
             </div>
           </dl>
           <p className="border-t border-line px-5 py-4 text-[11.5px] leading-relaxed text-muted">
-            SavariGo does not keep a payout-bank ledger inside this database yet, so settlement
+            OruDrive does not keep a payout-bank ledger inside this database yet, so settlement
             amounts are recalculated from recorded payments each time you load this page. Ask
             Master Admin for the transfer against a period, and raise a Support ticket if the
             figure you receive does not match the numbers shown here.

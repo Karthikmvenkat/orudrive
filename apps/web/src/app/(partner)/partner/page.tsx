@@ -135,7 +135,7 @@ export default async function PartnerDashboardPage() {
       {overview.partner.status !== "APPROVED" && (
         <div className="rounded-panel border border-amber-200 bg-tint-butter px-4 py-3 text-[12.5px] leading-relaxed text-amber-900">
           Your partner account is {overview.partner.status.toLowerCase()}. Vehicles you list stay
-          pending and never appear on the SavariGo website or app until Master Admin approves both
+          pending and never appear on the OruDrive website or app until Master Admin approves both
           the partner and each vehicle.
         </div>
       )}
@@ -212,7 +212,7 @@ export default async function PartnerDashboardPage() {
               label: "Raise a Ticket",
               href: "/partner/support",
               icon: Ticket,
-              description: "Ask the SavariGo team",
+              description: "Ask the OruDrive team",
             },
           ]}
         />

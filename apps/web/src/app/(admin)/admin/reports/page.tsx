@@ -234,7 +234,7 @@ export default async function AdminReportsPage({
                   <p className="font-semibold text-ink">{row.tradingName}</p>
                 )}
                 <p className="text-[11px] text-muted">
-                  {row.partnerCode ?? "Direct SavariGo fleet"}
+                  {row.partnerCode ?? "Direct OruDrive fleet"}
                 </p>
               </td>
               <td className="px-5 py-3.5 text-ink-soft">{row.city ?? "—"}</td>

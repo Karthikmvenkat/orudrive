@@ -5,7 +5,7 @@ import { FaqExplorer } from "@/components/shared/faq-explorer";
 export const metadata: Metadata = {
   title: "FAQ & Support",
   description:
-    "Answers about booking, documents, deposits, cancellations, refunds, breakdowns and delivery across SavariGo rentals and rides in Puducherry.",
+    "Answers about booking, documents, deposits, cancellations, refunds, breakdowns and delivery across OruDrive rentals and rides in Puducherry.",
 };
 
 export default function FaqPage() {

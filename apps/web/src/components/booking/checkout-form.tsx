@@ -351,7 +351,7 @@ export function CheckoutForm({
         key: order.keyId,
         amount: order.amountPaise,
         currency: order.currency,
-        name: "SavariGo",
+        name: "OruDrive",
         description: `${vehicle.name} · ${booking.code}`,
         order_id: order.order.id,
         prefill: {

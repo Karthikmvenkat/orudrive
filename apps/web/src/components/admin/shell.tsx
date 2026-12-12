@@ -103,9 +103,9 @@ export function AdminShell({
     <div className="min-h-dvh bg-page">
       <div className="flex">
         <aside className="sticky top-0 hidden h-dvh w-[252px] shrink-0 flex-col overflow-y-auto border-r border-line bg-forest px-3 py-5 lg:flex">
-          <Link href="/admin" className="px-3" aria-label="SavariGo admin">
+          <Link href="/admin" className="px-3" aria-label="OruDrive admin">
             <span className="text-[18px] font-extrabold tracking-[-0.02em] text-white">
-              SavariGo <span className="text-brand-400">Admin</span>
+              OruDrive <span className="text-brand-400">Admin</span>
             </span>
           </Link>
 

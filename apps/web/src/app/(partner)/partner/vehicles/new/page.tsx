@@ -65,7 +65,7 @@ export default async function PartnerNewVehiclePage({
             },
             {
               title: "Approved vehicles go live",
-              body: "Once status becomes Available the listing appears on the SavariGo website and mobile app at the day rate you set.",
+              body: "Once status becomes Available the listing appears on the OruDrive website and mobile app at the day rate you set.",
             },
             {
               title: "Bookings arrive on this portal",
@@ -87,7 +87,7 @@ export default async function PartnerNewVehiclePage({
         </ol>
         <p className="flex items-start gap-2 border-t border-line px-5 py-4 text-[11.5px] leading-relaxed text-muted">
           <ShieldCheck className="mt-0.5 size-4 shrink-0 text-brand-700" />
-          SavariGo records your commission rate on every booking, so the payout you see in My
+          OruDrive records your commission rate on every booking, so the payout you see in My
           Earnings & Payments always matches the rate Master Admin approved for your partner
           account.
         </p>

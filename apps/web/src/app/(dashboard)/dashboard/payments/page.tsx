@@ -71,7 +71,7 @@ export default async function PaymentsPage() {
       <DashboardHero
         eyebrow="Billing"
         title="Payments & Invoices"
-        description="Every charge, refund and receipt for your SavariGo bookings in one place."
+        description="Every charge, refund and receipt for your OruDrive bookings in one place."
       />
 
       <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
@@ -104,7 +104,7 @@ export default async function PaymentsPage() {
         <div className="rounded-panel border border-line bg-surface p-5">
           <p className="text-[13px] font-bold text-ink">Card details are never stored</p>
           <p className="mt-1.5 text-[12px] leading-relaxed text-muted">
-            Payments are processed by our PCI-DSS compliant partner. SavariGo only keeps the last
+            Payments are processed by our PCI-DSS compliant partner. OruDrive only keeps the last
             four digits for your records.
           </p>
         </div>

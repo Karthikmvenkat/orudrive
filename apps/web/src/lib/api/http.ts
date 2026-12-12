@@ -110,7 +110,7 @@ export async function apiRequest<T>(
   } catch (error) {
     throw new ApiError(
       503,
-      "The SavariGo API is unreachable. Check that the backend is running.",
+      "The OruDrive API is unreachable. Check that the backend is running.",
       "API_UNREACHABLE",
       error,
     );

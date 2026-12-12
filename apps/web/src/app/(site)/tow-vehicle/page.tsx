@@ -186,7 +186,7 @@ export default function TowVehiclePage() {
             <div className="relative aspect-[4/3] overflow-hidden rounded-panel">
               <Image
                 src="/images/services/tow-service.jpg"
-                alt="SavariGo tow crew loading a scooter onto a flatbed truck in Puducherry"
+                alt="OruDrive tow crew loading a scooter onto a flatbed truck in Puducherry"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
                 className="object-cover"

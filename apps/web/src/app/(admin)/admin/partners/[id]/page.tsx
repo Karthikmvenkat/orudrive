@@ -90,7 +90,7 @@ export default async function AdminPartnerDetailPage({
         <StatCard
           label="Commission"
           value={`${partner.commissionPercent}%`}
-          hint="Kept by SavariGo"
+          hint="Kept by OruDrive"
           icon={Percent}
           tint="peach"
         />

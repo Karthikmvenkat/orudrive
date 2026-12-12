@@ -151,7 +151,7 @@ export default async function PartnerDocumentsPage({
 
         <AdminPanel
           title="Submit a document"
-          description="SavariGo stores the file link and the review decision; uploads are not held in this database."
+          description="OruDrive stores the file link and the review decision; uploads are not held in this database."
         >
           <form action={uploadDocument} className="grid gap-3 p-5">
             <input type="hidden" name="redirectTo" value="/partner/documents" />
@@ -169,7 +169,7 @@ export default async function PartnerDocumentsPage({
             </Field>
             <Field
               label="File link"
-              hint="A full https:// URL or a path on savarigo, eg /documents/rc.pdf"
+              hint="A full https:// URL or a path on our media host, eg /documents/rc.pdf"
             >
               <input name="url" required placeholder="/documents/rc-tn10ab1234.pdf" className={adminInput} />
             </Field>

@@ -6,7 +6,7 @@ import { LegalShell, type LegalSection } from "@/components/shared/legal-shell";
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description:
-    "How SavariGo collects, uses and protects your personal information across rentals, bike taxis and driver bookings — and the choices you have.",
+    "How OruDrive collects, uses and protects your personal information across rentals, bike taxis and driver bookings — and the choices you have.",
 };
 
 const sections: LegalSection[] = [
@@ -21,7 +21,7 @@ const sections: LegalSection[] = [
       "Identity documents: driving licence and one government photo ID, reviewed for verification.",
       "Booking details: pickup and drop locations, dates, vehicle and trip history.",
       "Payment records: amount, method and transaction reference. We never receive or store full card numbers or CVV.",
-      "Technical data: device type, browser, IP address and pages visited on SavariGo.",
+      "Technical data: device type, browser, IP address and pages visited on OruDrive.",
     ],
   },
   {
@@ -43,7 +43,7 @@ const sections: LegalSection[] = [
     id: "payments",
     title: "4. Payments",
     paragraphs: [
-      "Payments are processed by a PCI-DSS compliant payment partner and UPI providers. Card details are entered directly with the payment processor over an encrypted connection and are never stored on SavariGo servers. We retain only the transaction reference, amount and status needed for refunds and accounting.",
+      "Payments are processed by a PCI-DSS compliant payment partner and UPI providers. Card details are entered directly with the payment processor over an encrypted connection and are never stored on OruDrive servers. We retain only the transaction reference, amount and status needed for refunds and accounting.",
     ],
   },
   {
@@ -94,7 +94,7 @@ const sections: LegalSection[] = [
     id: "children",
     title: "10. Children",
     paragraphs: [
-      "SavariGo accounts are for people aged 18 and above. We do not knowingly collect personal data from children. If you believe a child has created an account, contact us and we will remove it.",
+      "OruDrive accounts are for people aged 18 and above. We do not knowingly collect personal data from children. If you believe a child has created an account, contact us and we will remove it.",
     ],
   },
   {
@@ -124,9 +124,9 @@ export default function PrivacyPage() {
         updated="1 November 2026"
         intro={
           <p>
-            SavariGo handles personal data to verify riders, hand over vehicles and keep every trip
+            OruDrive handles personal data to verify riders, hand over vehicles and keep every trip
             safe. This policy explains what we collect, how long we keep it and the choices you
-            have. It applies to savarigo.com, the SavariGo app and our support channels.
+            have. It applies to savarigo.com, the OruDrive app and our support channels.
           </p>
         }
         sections={sections}

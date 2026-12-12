@@ -25,7 +25,7 @@ const menus = [
     links: [
       { label: "Become a partner", href: "/list-your-vehicle" },
       { label: "Partner portal", href: "/partner" },
-      { label: "How SavariGo works", href: "/how-it-works" },
+      { label: "How OruDrive works", href: "/how-it-works" },
     ],
   },
   {
@@ -33,7 +33,7 @@ const menus = [
     links: [
       { label: "List your fleet", href: "/list-your-vehicle" },
       { label: "Corporate rides", href: "/contact" },
-      { label: "About SavariGo", href: "/about" },
+      { label: "About OruDrive", href: "/about" },
     ],
   },
 ];

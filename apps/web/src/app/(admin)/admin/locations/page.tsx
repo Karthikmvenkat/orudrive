@@ -50,7 +50,7 @@ export default async function AdminLocationsPage({
   return (
     <AdminPage
       title="City & Location"
-      description="Where SavariGo operates: the cities covered and the physical handover points customers pick at checkout."
+      description="Where OruDrive operates: the cities covered and the physical handover points customers pick at checkout."
       notice={firstParam(params.notice)}
       error={firstParam(params.error)}
     >

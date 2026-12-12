@@ -25,7 +25,7 @@ import { howItWorks, faqs } from "@/lib/data/content";
 export const metadata: Metadata = {
   title: "How It Works",
   description:
-    "From search to return — see how booking a bike, scooter, car, bike taxi or driver works on SavariGo, what documents you need and what happens at pickup.",
+    "From search to return — see how booking a bike, scooter, car, bike taxi or driver works on OruDrive, what documents you need and what happens at pickup.",
 };
 
 const icons = {
@@ -134,7 +134,7 @@ export default function HowItWorksPage() {
             to final drop.
           </>
         }
-        description="Four steps, a ten-minute handover and no paperwork at the counter. Here's exactly what happens when you book with SavariGo."
+        description="Four steps, a ten-minute handover and no paperwork at the counter. Here's exactly what happens when you book with OruDrive."
         breadcrumbs={[{ label: "Home", href: "/" }, { label: "How It Works" }]}
         actions={[
           { label: "Browse vehicles", href: "/bikes-scooters" },

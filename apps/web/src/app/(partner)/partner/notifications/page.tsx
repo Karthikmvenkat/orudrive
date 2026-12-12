@@ -68,7 +68,7 @@ export default async function PartnerNotificationsPage({
   return (
     <AdminPage
       title="Notifications"
-      description="Everything SavariGo has sent to your partner account — booking decisions, payment records, document reviews and broadcasts from Master Admin."
+      description="Everything OruDrive has sent to your partner account — booking decisions, payment records, document reviews and broadcasts from Master Admin."
       notice={firstParam(params.notice)}
       error={firstParam(params.error)}
       action={

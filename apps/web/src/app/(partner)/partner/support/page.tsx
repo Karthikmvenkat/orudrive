@@ -74,7 +74,7 @@ export default async function PartnerSupportPage({
   return (
     <AdminPage
       title="Support"
-      description="Raise an issue with the SavariGo partner desk — payouts, a vehicle that will not clear approval, or a rider dispute. Staff replies land here and in your notifications."
+      description="Raise an issue with the OruDrive partner desk — payouts, a vehicle that will not clear approval, or a rider dispute. Staff replies land here and in your notifications."
       notice={firstParam(params.notice)}
       error={firstParam(params.error)}
     >
@@ -258,7 +258,7 @@ export default async function PartnerSupportPage({
                         >
                           <p className="text-[11px] font-bold text-ink-soft">
                             {message.isFromStaff
-                              ? `SavariGo desk · ${message.authorEmail ?? ""}`
+                              ? `OruDrive desk · ${message.authorEmail ?? ""}`
                               : "You"}
                           </p>
                           <p className="mt-1 text-[12px] leading-relaxed text-ink">{message.body}</p>

@@ -19,8 +19,8 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL("https://savarigo.com"),
   title: {
-    default: "SavariGo — Bikes, Scooters, Cars & Drivers in Puducherry",
-    template: "%s | SavariGo",
+    default: "OruDrive — Bikes, Scooters, Cars & Drivers in Puducherry",
+    template: "%s | OruDrive",
   },
   description:
     "Rent bikes, scooters and cars or book a professional driver in Puducherry. Transparent pricing, verified vehicles and 24/7 support.",
@@ -32,12 +32,12 @@ export const metadata: Metadata = {
     "driver on demand",
   ],
   openGraph: {
-    title: "SavariGo — Your city. Your ride. Your freedom.",
+    title: "OruDrive — Your city. Your ride. Your freedom.",
     description:
       "Puducherry's trusted rental platform for bikes, scooters, cars and professional drivers.",
     type: "website",
     locale: "en_IN",
-    siteName: "SavariGo",
+    siteName: "OruDrive",
   },
 };
 

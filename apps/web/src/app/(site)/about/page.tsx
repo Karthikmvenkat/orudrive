@@ -21,7 +21,7 @@ import { Button } from "@/components/ui/button";
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "SavariGo is Puducherry's homegrown mobility platform — bike, scooter and car rentals, bike taxis and professional drivers, built around transparent pricing and local support.",
+    "OruDrive is Puducherry's homegrown mobility platform — bike, scooter and car rentals, bike taxis and professional drivers, built around transparent pricing and local support.",
 };
 
 const stats = [
@@ -79,7 +79,7 @@ export default function AboutPage() {
             Built for the way you move.
           </>
         }
-        description="SavariGo started with six scooters, a garage near Rock Beach and a simple frustration: renting a vehicle here took longer than the trip itself."
+        description="OruDrive started with six scooters, a garage near Rock Beach and a simple frustration: renting a vehicle here took longer than the trip itself."
         breadcrumbs={[{ label: "Home", href: "/" }, { label: "About Us" }]}
         actions={[
           { label: "See our fleet", href: "/bikes-scooters" },
@@ -125,7 +125,7 @@ export default function AboutPage() {
               </p>
               <p>
                 So we built the fleet we&apos;d want to rent from — serviced locally, insured
-                properly, and handed over by people who actually ride. Today SavariGo covers
+                properly, and handed over by people who actually ride. Today OruDrive covers
                 two-wheelers, cars, bike taxis and professional drivers, but the brief hasn&apos;t
                 changed.
               </p>

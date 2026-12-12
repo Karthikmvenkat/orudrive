@@ -6,7 +6,7 @@ import { LegalShell, type LegalSection } from "@/components/shared/legal-shell";
 export const metadata: Metadata = {
   title: "Terms & Conditions",
   description:
-    "The terms that govern SavariGo rentals, bike taxis and driver services — eligibility, deposits, cancellation and refund rules, vehicle use and liability.",
+    "The terms that govern OruDrive rentals, bike taxis and driver services — eligibility, deposits, cancellation and refund rules, vehicle use and liability.",
 };
 
 const sections: LegalSection[] = [
@@ -27,7 +27,7 @@ const sections: LegalSection[] = [
     id: "bookings",
     title: "2. Bookings and confirmation",
     paragraphs: [
-      "A booking is confirmed only when you receive a booking code from SavariGo. Prices shown during search are held for the duration of checkout and include the rental, applicable taxes and any extras you select.",
+      "A booking is confirmed only when you receive a booking code from OruDrive. Prices shown during search are held for the duration of checkout and include the rental, applicable taxes and any extras you select.",
       "Vehicle photographs are representative of the model. Where a specific vehicle is unavailable, we may offer an equivalent or better vehicle at the same price, and you may decline it for a full refund.",
     ],
   },
@@ -50,7 +50,7 @@ const sections: LegalSection[] = [
       "Between 24 and 6 hours before pickup: 50% of the rental amount is refunded.",
       "Under 6 hours before pickup, or no-show: the first day's rent is non-refundable.",
       "Security deposits are always refunded in full unless damage or traffic penalties apply.",
-      "If SavariGo cancels a confirmed booking, you receive a 100% refund plus any delivery fee paid.",
+      "If OruDrive cancels a confirmed booking, you receive a 100% refund plus any delivery fee paid.",
     ],
   },
   {
@@ -101,14 +101,14 @@ const sections: LegalSection[] = [
     title: "10. Bike taxi and driver services",
     paragraphs: [
       "Bike taxi fares are fixed per route and displayed before you book; waiting time beyond 5 minutes and tolls or parking are billed at actuals. Driver services include the driver's night allowance where stated, but not fuel, tolls or parking.",
-      "Captains and drivers are independent partners verified by SavariGo. Riders and drivers must treat each other with respect; we may suspend accounts for harassment or unsafe conduct.",
+      "Captains and drivers are independent partners verified by OruDrive. Riders and drivers must treat each other with respect; we may suspend accounts for harassment or unsafe conduct.",
     ],
   },
   {
     id: "liability",
     title: "11. Liability",
     paragraphs: [
-      "SavariGo acts as a booking and fleet-management platform. To the extent permitted by law, our liability for any claim is limited to the total rental amount paid for the affected booking. We are not liable for indirect losses such as missed flights, lost earnings or personal belongings left in a vehicle.",
+      "OruDrive acts as a booking and fleet-management platform. To the extent permitted by law, our liability for any claim is limited to the total rental amount paid for the affected booking. We are not liable for indirect losses such as missed flights, lost earnings or personal belongings left in a vehicle.",
       "Nothing in these terms limits liability that cannot be excluded under applicable Indian law.",
     ],
   },
@@ -138,7 +138,7 @@ export default function TermsPage() {
         updated="1 November 2026"
         intro={
           <p>
-            These terms apply to every booking made on SavariGo, including self-drive rentals,
+            These terms apply to every booking made on OruDrive, including self-drive rentals,
             bike taxis and driver services. By confirming a booking you accept them. Plain-language
             summaries are shown in the app, but this document is the binding version.
           </p>

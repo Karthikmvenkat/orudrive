@@ -15,7 +15,7 @@ import { safeVehicles } from "@/lib/api/catalogue";
 import { featuredVehicles, vehicles } from "@/lib/data/vehicles";
 
 export const metadata: Metadata = {
-  title: "SavariGo — Your city. Your ride. Your freedom.",
+  title: "OruDrive — Your city. Your ride. Your freedom.",
   description:
     "Rent bikes, scooters and cars, book a bike taxi or hire a professional driver in Puducherry. Verified vehicles, transparent pricing and 24/7 support.",
 };

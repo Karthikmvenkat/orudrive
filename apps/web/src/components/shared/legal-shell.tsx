@@ -69,7 +69,7 @@ export function LegalShell({
           ))}
           <p className="mt-10 border-t border-line pt-6 text-[12px] text-muted">
             Questions about this document? Email{" "}
-            <a href="mailto:legal@savarigo.com">legal@savarigo.com</a> or write to SavariGo, 12 Rue
+            <a href="mailto:legal@savarigo.com">legal@savarigo.com</a> or write to OruDrive, 12 Rue
             Suffren, White Town, Puducherry 605001.
           </p>
         </div>

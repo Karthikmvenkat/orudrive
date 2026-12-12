@@ -23,7 +23,7 @@ import {
 export const metadata: Metadata = {
   title: "List Your Vehicle",
   description:
-    "Rent out your fleet in Puducherry through SavariGo. Apply with your GSTIN, get verified by our team, then list and price your own vehicles.",
+    "Rent out your fleet in Puducherry through OruDrive. Apply with your GSTIN, get verified by our team, then list and price your own vehicles.",
 };
 
 const benefits = [
@@ -125,7 +125,7 @@ export default function ListYourVehiclePage() {
 
       <section className="container-page py-12 lg:py-16">
         <SectionHeading
-          eyebrow="Why list with SavariGo"
+          eyebrow="Why list with OruDrive"
           title="A rental business without the admin"
           description="You own the vehicles. We bring verified riders, hold their deposits and take care of booking, billing and support."
         />

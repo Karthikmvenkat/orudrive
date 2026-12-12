@@ -89,7 +89,7 @@ export default async function PartnerVehiclesPage({
   return (
     <AdminPage
       title="My Vehicles"
-      description="Your own fleet only. SavariGo never shows another partner's vehicles here, and only Master Admin can move a vehicle from Pending approval to Available."
+      description="Your own fleet only. OruDrive never shows another partner's vehicles here, and only Master Admin can move a vehicle from Pending approval to Available."
       notice={firstParam(params.notice)}
       error={firstParam(params.error)}
       action={
