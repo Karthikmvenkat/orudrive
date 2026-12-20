@@ -13,7 +13,7 @@ import { Type } from "class-transformer";
 const TIME = /^([01]\d|2[0-3]):[0-5]\d$/;
 
 export class CreateLocationDto {
-  @ApiProperty({ example: "White Town Hub" })
+  @ApiProperty({ example: "White Town" })
   @IsString()
   @MinLength(2)
   @MaxLength(80)
