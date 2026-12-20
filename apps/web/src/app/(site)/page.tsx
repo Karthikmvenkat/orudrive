@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Hero } from "@/components/home/hero";
 import { ServicesSection } from "@/components/home/services-section";
 import { BookingBar } from "@/components/home/booking-bar";
+import { CampaignRail } from "@/components/home/campaign-rail";
 import { NearbyRides } from "@/components/home/nearby-rides";
 import { OfferBanner } from "@/components/home/offer-banner";
 import { HowItWorksSection } from "@/components/home/how-it-works-section";
@@ -40,6 +41,7 @@ export default async function HomePage() {
       <Hero />
       <ServicesSection />
       <BookingBar />
+      <CampaignRail />
       <NearbyRides fallback={popular} />
       <OfferBanner />
       <HowItWorksSection />
