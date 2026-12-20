@@ -38,6 +38,14 @@ const plans = [
   { label: "7 days", days: 7, discount: 0.12 },
 ];
 
+const bikeTerms = [
+  "Documents required: Aadhar Card and Driving License. The rider needs to present all the original documents at the time of pickup.",
+  "In case of any damage to the vehicle, the customer is liable to pay the repair charges as per the Authorised Service Centre.",
+  "If any customer is late for drop-off, then we will charge for a full day.",
+  "Outstation travel is not allowed.",
+  "Customer must take a photo or video of the scooter at pickup as proof of any existing damage.",
+];
+
 export function VehicleTabs({ vehicle }: { vehicle: Vehicle }) {
   return (
     <Tabs defaultValue="overview" className="mt-7">
@@ -85,6 +93,25 @@ export function VehicleTabs({ vehicle }: { vehicle: Vehicle }) {
             <li>• Fuel level at pickup must be matched at return.</li>
           </ul>
         </div>
+
+        {(vehicle.category === "scooter" || vehicle.category === "motorcycle") && (
+          <div className="rounded-xl border border-line bg-page/50 p-4">
+            <h3 className="text-[13px] font-bold text-ink">Terms &amp; Conditions</h3>
+            <ul className="mt-2.5 space-y-2">
+              {bikeTerms.map((term) => (
+                <li
+                  key={term}
+                  className="flex items-start gap-2 text-[12px] leading-relaxed text-muted"
+                >
+                  <span className="mt-0.5 grid size-4 shrink-0 place-items-center rounded-full bg-brand-500 text-ink">
+                    <Check className="size-2.5" strokeWidth={3} />
+                  </span>
+                  {term}
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
       </TabsContent>
 
       <TabsContent value="specs">

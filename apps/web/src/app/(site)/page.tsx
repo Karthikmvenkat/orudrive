@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import { Hero } from "@/components/home/hero";
 import { ServicesSection } from "@/components/home/services-section";
 import { BookingBar } from "@/components/home/booking-bar";
 import { CampaignRail } from "@/components/home/campaign-rail";
@@ -38,10 +37,10 @@ export default async function HomePage() {
 
   return (
     <>
-      <Hero />
+      <h1 className="sr-only">Your Ride. Your Freedom.</h1>
+      <CampaignRail />
       <ServicesSection />
       <BookingBar />
-      <CampaignRail />
       <NearbyRides fallback={popular} />
       <OfferBanner />
       <HowItWorksSection />

@@ -55,6 +55,14 @@ type Tab = 'overview' | 'specs' | 'plans' | 'reviews';
 
 const DURATIONS = [1, 2, 3, 5, 7, 10, 14, 21, 30];
 
+const BIKE_TERMS = [
+  'Documents required: Aadhar Card and Driving License. The rider needs to present all the original documents at the time of pickup.',
+  'In case of any damage to the vehicle, the customer is liable to pay the repair charges as per the Authorised Service Centre.',
+  'If any customer is late for drop-off, then we will charge for a full day.',
+  'Outstation travel is not allowed.',
+  'Customer must take a photo or video of the scooter at pickup as proof of any existing damage.',
+];
+
 function reviewCountLabel(count: number): string {
   return count >= 1000 ? `${(count / 1000).toFixed(1).replace(/\.0$/, '')}k` : String(count);
 }
@@ -140,7 +148,7 @@ export default function VehicleDetailScreen() {
   // can open; the browser has no share sheet, so the link is copied instead.
   async function shareRide() {
     const link = `${mediaBaseUrl()}/vehicles/${vehicle.slug}`;
-    const message = `${vehicle.name} on SavariGo — ${link}`;
+    const message = `${vehicle.name} on OruDrive — ${link}`;
     if (Platform.OS === 'web') {
       await Clipboard.setStringAsync(message);
       setLinkCopied(true);
@@ -380,7 +388,7 @@ export default function VehicleDetailScreen() {
               </View>
 
               <ThemedText type="heading" style={styles.tabHeading}>
-                Why book with SavariGo
+                Why book with OruDrive
               </ThemedText>
               <View style={styles.includeRow}>
                 <Include
@@ -429,6 +437,19 @@ export default function VehicleDetailScreen() {
                   }
                 />
               </View>
+
+              {vehicle.category.slug === 'scooter' || vehicle.category.slug === 'motorcycle' ? (
+                <>
+                  <ThemedText type="heading" style={styles.tabHeading}>
+                    Terms &amp; Conditions
+                  </ThemedText>
+                  <View style={styles.terms}>
+                    {BIKE_TERMS.map((term) => (
+                      <CheckLine key={term} text={term} />
+                    ))}
+                  </View>
+                </>
+              ) : null}
 
               <View style={[styles.vendor, { backgroundColor: theme.brandSoft }]}>
                 <View style={styles.vendorText}>
