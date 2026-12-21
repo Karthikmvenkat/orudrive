@@ -74,9 +74,9 @@ export function CampaignRail() {
   }
 
   return (
-    <section className="container-page py-6 lg:py-8" aria-label="Featured offers">
+    <section className="container-page py-4 lg:py-5" aria-label="Featured offers">
       <div
-        className="relative"
+        className="relative mx-auto w-full max-w-4xl"
         onMouseEnter={() => setPaused(true)}
         onMouseLeave={() => setPaused(false)}
         onFocusCapture={() => setPaused(true)}
